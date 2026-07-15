@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    android:padding="24dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_marginTop="80dp"
+                android:layout_marginBottom="16dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="#4CAF50" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Payment Successful!"
+                android:textColor="#333333"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/successMessageText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your ticket has been securely generated and saved in My Ticket page."
+                android:textColor="#757575"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:layout_marginBottom="32dp"
+                android:paddingHorizontal="16dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#F5F5F5"
+                android:padding="20dp"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Transaction Details"
+                    android:textSize="13sp"
+                    android:textColor="#9E9E9E"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/successEventTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Event Name"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/successEventDateVenue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Date | Venue"
+                    android:textSize="14sp"
+                    android:textColor="#757575"
+                    android:layout_marginBottom="16dp"/>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" android:layout_marginBottom="16dp"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                    <TextView android:id="@+id/labelBuyer" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Buyer" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/successBuyerName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Izzat Azman" android:textStyle="bold" android:textSize="15sp" android:textColor="#333333"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/rowStudentId" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <TextView android:id="@+id/labelIdOrEmail" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Student ID" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/successIdOrEmailValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2023123456" android:textStyle="bold" android:textSize="15sp" android:textColor="#333333"/>
+                </LinearLayout>
+
+                <View android:id="@+id/dividerBeforeMerit" android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" android:layout_marginBottom="16dp"/>
+
+                <LinearLayout android:id="@+id/rowMeritPoints" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Merit Points" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/successEventMerit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.25" android:textStyle="bold" android:textSize="15sp" android:textColor="#333333"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                    <TextView android:id="@+id/labelPaidVia" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Paid via" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/valuePaidVia" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Evently Wallet" android:textStyle="bold" android:textSize="15sp" android:textColor="#333333"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/rowBalanceAfter" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Balance After Payment" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/successWalletBalance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM --.--" android:textStyle="bold" android:textSize="15sp" android:textColor="#333333"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" android:layout_marginBottom="16dp"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Amount Paid" android:textColor="#757575" android:textSize="15sp"/>
+                    <TextView android:id="@+id/successEventPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 5.00" android:textStyle="bold" android:textColor="#333333" android:textSize="16sp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="48dp">
+
+        <Button android:id="@+id/viewTicketButton" android:layout_width="match_parent" android:layout_height="55dp" android:text="VIEW E-TICKET" android:backgroundTint="#6200EE" android:layout_marginBottom="12dp"/>
+
+        <Button android:id="@+id/backToHomeButton" android:layout_width="match_parent" android:layout_height="55dp" android:text="BACK TO HOME" style="?attr/materialButtonOutlinedStyle" android:textColor="#6200EE" android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/exploreMoreButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Explore more events"
+            android:textColor="#6200EE"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="24dp"/>
+    </LinearLayout>
+
+</LinearLayout>
